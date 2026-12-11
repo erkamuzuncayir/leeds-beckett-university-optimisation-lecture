@@ -2,7 +2,7 @@
 
 Project repository for the 3-hour workshop **"Primer for Memory-Aware Programming & Object Pooling in UE5"**, delivered to undergraduate Game Design students at Leeds Beckett University.
 
-![Bullet Hell Arena Gameplay](gameplay.png)
+![Bullet Hell Arena Gameplay](docs/gameplay.png)
 
 ## The Lecture
 
@@ -10,7 +10,7 @@ Project repository for the 3-hour workshop **"Primer for Memory-Aware Programmin
 
 The talk walks through how everyday operations — `SpawnActor` / `DestroyActor` — drive memory fragmentation and garbage-collection hitches, why cache locality matters in the game loop, and how object pooling eliminates those costs. It closes with a live exercise: refactoring a naive enemy spawner into a pooled one.
 
-**Talk slides:** [`slides.pdf`](slides.pdf)
+[**Talk slides**](docs/slides.pdf)
 
 **No C++ required — the entire project is built in Blueprints.**
 
